@@ -23,4 +23,4 @@ Actively seeking Data Analyst roles in the USA | F1 OPT | Open to work
 
 ## Connect
 - LinkedIn: [linkedin.com/in/avinashkumarparmar](https://linkedin.com/in/avinashkumarparmar)
-- Email: your-email@gmail.com
+- Email: parmaravinash834@gmail.com
